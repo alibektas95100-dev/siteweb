@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Salon Élégance - Coiffeur</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#333;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f");
+    background-size:cover;
+    background-position:center;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+
+section{
+    padding:40px;
+    text-align:center;
+}
+
+.services{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.prix{
+    background:#111;
+    color:white;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, textarea{
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px;
+    background:#d4af37;
+    border:none;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Salon Élégance</h1>
+<p>Votre style, notre passion</p>
+</header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#services">Services</a>
+<a href="#tarifs">Tarifs</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+Votre nouveau look commence ici
+</div>
+
+<section id="accueil">
+<h2>Bienvenue dans notre salon</h2>
+<p>
+Le Salon Élégance vous accueille pour des coupes modernes, des colorations
+professionnelles et des soins capillaires de qualité.
+Notre équipe de coiffeurs passionnés vous aide à trouver le style parfait.
+</p>
+</section>
+
+<section id="services">
+<h2>Nos Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Coupe</h3>
+<p>Coupe homme, femme et enfant avec conseils personnalisés.</p>
+</div>
+
+<div class="card">
+<h3>Coloration</h3>
+<p>Colorations modernes, mèches, balayage et ombré.</p>
+</div>
+
+<div class="card">
+<h3>Soins</h3>
+<p>Soins réparateurs pour cheveux secs ou abîmés.</p>
+</div>
+
+</div>
+</section>
+
+<section id="tarifs" class="prix">
+<h2>Tarifs</h2>
+<p>Coupe Homme : 20€</p>
+<p>Coupe Femme : 35€</p>
+<p>Coloration : 45€</p>
+<p>Balayage : 60€</p>
+</section>
+
+<section id="contact">
+<h2>Réserver un rendez-vous</h2>
+
+<form>
+<input type="text" placeholder="Votre nom" required>
+<input type="email" placeholder="Votre email" required>
+<input type="date" required>
+<textarea placeholder="Votre message"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+
+</section>
+
+<footer>
+<p>📍 12 Rue de la Beauté | 📞 01 23 45 67 89</p>
+<p>© 2026 Salon Élégance</p>
+</footer>
+
+</body>
+</html>
